@@ -43,15 +43,20 @@ body {
 }
 
 /* ---------- Top nav ---------- */
-nav.top {
-  border-bottom: 1px solid var(--line);
-  background: var(--bg);
+
+header {
   position: sticky;
   top: 0;
   z-index: 10;
+}
+
+nav.top {
+  border-bottom: 1px solid var(--line);
+  background: var(--bg);
   backdrop-filter: blur(8px);
   background: rgba(251, 250, 247, 0.85);
 }
+
 
 nav.top .inner {
   max-width: var(--maxw);
@@ -111,15 +116,16 @@ h1 {
   font-weight: 400;
 }
 
-h1 .sub {
-  display: block;
+
+hgroup .sub {
   font-family: var(--sans);
   font-size: 15px;
   font-weight: 400;
   color: var(--muted);
   letter-spacing: 0.02em;
   text-transform: uppercase;
-  margin-top: 16px;
+  margin-top: 12px;
+  margin-bottom: 0;
 }
 
 h2 {
@@ -345,14 +351,18 @@ hr {
 
 /* ---------- Footer ---------- */
 footer {
+  max-width: var(--maxw);
+  margin: 0 auto;
   border-top: 1px solid var(--line);
-  margin-top: 64px;
-  padding: 32px 0;
+  padding: 32px 28px;
   font-size: 13px;
   color: var(--muted);
   text-align: center;
 }
 
+@media (min-width: 900px) {
+  footer { padding: 32px; }
+}
 /* ---------- Subtle reveal animation ---------- */
 .reveal {
   opacity: 0;
@@ -412,9 +422,7 @@ footer {
   margin-bottom: 20px;
 }
 
-@media (min-width: 700px) {
-  .sim-stage { grid-template-columns: 1fr 1fr; gap: 18px; }
-}
+
 
 .sim-panel {
   border: 1px solid var(--line);
