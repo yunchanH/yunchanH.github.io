@@ -8,63 +8,77 @@
 </head>
 <body>
 
-<nav class="top">
-  <div class="inner">
-    <a href="index.html" class="brand">Yunchan <em>Hwang</em></a>
-    <ul>
-      <li><a href="index.html">About</a></li>
-      <li><a href="research.html" class="current">Research</a></li>
-      <li><a href="publications.html">Publications</a></li>
-      <li><a href="talks.html">Talks</a></li>
-      <li><a href="teaching.html">Teaching</a></li>
-      <li><a href="papers/Hwang_CV.pdf">CV</a></li>
-    </ul>
-  </div>
-</nav>
+<header>
+  <nav class="top">
+    <div class="inner">
+      <a href="index.html" class="brand">Yunchan <em>Hwang</em></a>
+      <ul>
+        <li><a href="index.html">About</a></li>
+        <li><a href="research.html" class="current" aria-current="page">Research</a></li>
+        <li><a href="publications.html">Publications</a></li>
+        <li><a href="talks.html">Talks</a></li>
+        <li><a href="teaching.html">Teaching</a></li>
+        <li><a href="papers/Hwang_CV.pdf">CV</a></li>
+      </ul>
+    </div>
+  </nav>
+</header>
 
 <main class="wrap">
 
-  <h1 class="reveal">Research</h1>
+  <section class="reveal">
+    <h1>Research</h1>
 
-  <p class="reveal" style="font-size: 17px; color: var(--muted); margin-top: 24px;">
-    My work develops optical imaging tools that <em>see what current clinical instruments cannot</em> in the human retina: capillary-level blood flow, the precise architecture of the outer retina, and the earliest signatures of disease before vision is lost.
-  </p>
-
-  <hr>
-
-  <div class="thrust reveal">
-    <h2 style="margin-top: 0;">Capillary-level blood flow speed imaging</h2>
-    <p>OCT angiography has long shown <em>where</em> blood flows in the retina, but not how fast. I developed a temporal-autocorrelation framework for <strong>Variable Interscan Time Analysis (VISTA) OCTA</strong> that recovers quantitative capillary blood flow speeds at the single capillary level.</p>
-    <p style="font-size: 14px; color: var(--muted);"><a href="https://doi.org/10.1364/BOE.488103" target="_blank" rel="noopener">Hwang et al.</a>, <em>Biomedical Optics Express</em> 14(6):2658 (2023) · Editor's Pick.</p>
-  </div>
-
-  <div class="thrust reveal">
-    <h2 style="margin-top: 0;">Hemodynamics in retinal disease</h2>
-    <p>Using VISTA OCTA as a measurement instrument, I study how blood flow changes across the spectrum of retinal disease. In <strong>diabetic retinopathy</strong>, I have shown that as disease severity progresses, capillaries drop out and the surviving capillaries carry faster blood flow.
-      In <strong>age-related macular degeneration</strong>, I have found that the choriocapillaris underlying large hypertransmission defects exhibits severe blood flow impairment that extends past the visible lesion margin, linking hemodynamic injury to a structural predictor of vision loss.</p>
-    <p style="font-size: 14px; color: var(--muted);">
-      <a href="https://doi.org/10.1097/IAE.0000000000004279" target="_blank" rel="noopener">Hwang et al.</a>, <em>RETINA</em> 45(1):35 (2025) · 
-      <a href="https://doi.org/10.1016/j.xops.2025.101060" target="_blank" rel="noopener">Hwang et al.</a>, <em>Ophthalmology Science</em> 6(3):101060 (2026).
+    <p style="font-size: 17px; color: var(--muted); margin-top: 24px;">
+      My work develops optical imaging tools that <em>see what current clinical instruments cannot</em> in the human retina: capillary-level blood flow, three-dimensional vascular architecture, the subcellular structure of the outer retina, and the earliest signatures of disease before vision is lost.
     </p>
-  </div>
+  </section>
 
-  <div class="thrust reveal">
-    <h2 style="margin-top: 0;">High-resolution OCT of the outer retina</h2>
-    <p>Photoreceptors are ultimately responsible for vision, so detecting changes in them as early as possible matters. I use high-resolution OCT to measure subcellular structural disruptions in the photoreceptors in age-related macular degeneration and retinitis pigmentosa.</p>
+  <hr>
+
+  <div>
+    <section class="thrust reveal">
+      <h2 style="margin-top: 0;">Vascular network analysis</h2>
+      <p>Retinal capillaries form a dense, three-dimensional microvascular network across multiple plexuses. I developed <strong>Network Analysis using Vascular Interconnectivity (NAVI) OCTA</strong> using 600 kHz swept-source OCT to reconstruct and analyze macular networks containing over 10,000 capillary segments. This framework quantifies inter-plexus connectivity alterations in <strong>diabetic retinopathy</strong> and integrates with VISTA OCTA to jointly study vascular topology and hemodynamics.</p>
+      <p style="font-size: 14px; color: var(--muted);">
+        <a href="https://www.pnas.org/doi/10.1073/pnas.2616213123" target="_blank" rel="noopener">Hwang et al.</a>, <em>PNAS</em> 123(48):e2616213123 (2026).
+      </p>
+    </section>
+
+    <section class="thrust reveal">
+      <h2 style="margin-top: 0;">Hemodynamics analysis</h2>
+      <p>OCT angiography has long shown <em>where</em> blood flows in the retina, but not how fast. I developed a temporal-autocorrelation framework for <strong>Variable Interscan Time Analysis (VISTA) OCTA</strong> that recovers quantitative blood flow speeds at the single-capillary level. Using VISTA OCTA across retinal disease, I have shown that in <strong>diabetic retinopathy</strong>, capillaries drop out as severity progresses while surviving capillaries carry faster blood flow; in <strong>age-related macular degeneration</strong>, the choriocapillaris underlying large hypertransmission defects exhibits blood flow speed impairment extending past the visible lesion margin, linking hemodynamics to a structural predictor of vision loss.</p>
+      <p style="font-size: 14px; color: var(--muted);">
+        <a href="https://doi.org/10.1364/BOE.488103" target="_blank" rel="noopener">Hwang et al.</a>, <em>Biomedical Optics Express</em> 14(6):2658 (2023) · Editor's Pick · 
+        <a href="https://doi.org/10.1097/IAE.0000000000004279" target="_blank" rel="noopener">Hwang et al.</a>, <em>RETINA</em> 45(1):35 (2025) · 
+        <a href="https://doi.org/10.1016/j.xops.2025.101060" target="_blank" rel="noopener">Hwang et al.</a>, <em>Ophthalmology Science</em> 6(3):101060 (2026).
+      </p>
+    </section>
+
+    <section class="thrust reveal">
+      <h2 style="margin-top: 0;">High-resolution OCT</h2>
+      <p>Photoreceptors and the retinal pigment epithelium (RPE) are ultimately responsible for vision, so detecting changes in them as early as possible matters. I use high-resolution OCT to measure subcellular structural disruptions in the outer retina in <strong>age-related macular degeneration</strong> and <strong>retinitis pigmentosa</strong>, including anatomically targeted en face RPE reflectivity mapping that captures patterns corresponding to fundus autofluorescence.</p>
+      <p style="font-size: 14px; color: var(--muted);">
+        <a href="https://www.sciencedirect.com/science/article/pii/S2666914526003830" target="_blank" rel="noopener">Hwang et al.</a>, <em>Ophthalmology Science</em> 7(1):101445 (2027) · 
+        <a href="https://iovs.arvojournals.org/view/journals/iovs/67/12/article-p74.xml" target="_blank" rel="noopener">Hassan, Hwang et al.</a>, <em>IOVS</em> 67(12):74 (2026).
+      </p>
+    </section>
   </div>
 
   <hr>
 
-  <h2>Looking forward</h2>
-  <p>As I move toward an independent program, I am most interested in pushing the limits of what we can detect from retinal capillaries. The retinal circulation is the only optically accessible capillary network in the central nervous system, and I see it as a window into vascular and neurological health far beyond the eye.</p>
+  <section class="reveal">
+    <h2>Looking forward</h2>
+    <p>As I move toward an independent program, I am most interested in pushing the limits of what we can detect from retinal capillaries. Because the retinal circulation is the only optically accessible capillary network in the central nervous system, advancing these measurements can both preserve vision earlier in ocular disease and serve as a window into broader vascular and neurological health.</p>
 
-  <p style="margin-top: 28px;">
-    <a href="publications.html" class="button">→ See publications</a>
-  </p>
-
-  <footer>© 2026 Yunchan Hwang · Cambridge, MA</footer>
+    <p style="margin-top: 28px;">
+      <a href="publications.html" class="button">→ See publications</a>
+    </p>
+  </section>
 
 </main>
+
+<footer>© 2026 Yunchan Hwang · Cambridge, MA</footer>
 
 </body>
 </html>
